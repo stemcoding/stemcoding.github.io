@@ -59,6 +59,14 @@ Here are some things to consider with the result
 * According to the data, how many years have there been so far of negligible production of Ozone depleting substances have there been? 5 years? 10 years? 15 years?
 * Some experts say that it might take another 40 years of negligible production of Ozone depleting substances before the Ozone layer above the South Pole fully recovers. Does 40 years seem like a reasonable estimate? What do you think?
 
+## Optional Extension: The latest data
+
+In November 2026, the National Oceanographic and Atmospheric Administration and NASA released a [surprising update](https://www.noaa.gov/news-release/noaa-nasa-release-measurements-of-2026-ozone-hole) about the Ozone hole.
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/BntIinjPNRw?si=gEtPq5qyL01cgE__" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+Double check the claims about the Ozone hole in 2026 in [the surprising update](https://www.noaa.gov/news-release/noaa-nasa-release-measurements-of-2026-ozone-hole) by comparing to data from [NASA Ozone watch](https://ozonewatch.gsfc.nasa.gov/statistics/annual_data.html)
+
 ## Optional Extension: What does the Ozone levels look like above your town?
 
 Earlier we used the [NASA Earth Systems Data Explorer](https://larc-mynasadata-2df7cce0.projects.earthengine.app/view/earth-system-data-explorer) to download Ozone data from above the South Pole, but you can specify any latitude and longitude and download a time series of that data.
